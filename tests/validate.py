@@ -17,3 +17,19 @@ for w in rows:
  assert w['count'] is None or isinstance(w['count'],int) and 0<w['count']<20
  for a in w['abilities']:assert all(k in a for k in ['name','trigger','effect'])
 print('PASS: 69 unique records; official roster parity; alliance counts; required fields; source URL format; ability schema')
+
+# Current format must remain consistent between roster evidence and displayed records.
+formats=check['sources']['formats']['url']
+for w in rows:
+ assert w['eligibility']['version']=='Autumn 2026 · 2026-11-20'
+ assert any(s['url']==formats for s in w['sources'])
+ assert '現行格式文件完整性確認' not in w['pending']
+ if w.get('memberVerification'):
+  assert w['count']==len(w['members'])
+  assert any(s['url']==w['memberVerification']['url'] for s in w['sources'])
+ if w.get('imagePage'):
+  assert w['imagePage']['url'].startswith('https://www.warhammer-community.com/en-gb/articles/')
+source=json.loads((root/'data/sources.json').read_text())
+assert len(source['competition']['forsaken'])==4
+assert len(source['competition']['restricted'])==12
+print('PASS: current format sources, verified member counts, external image-page links, 4/12 Nemesis lists')
