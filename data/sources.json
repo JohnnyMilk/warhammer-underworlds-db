@@ -1,6 +1,6 @@
 {
-  "siteVersion": "V0.9.3 · 圖像查閱版",
-  "checkedAt": "2026-12-02",
+  "siteVersion": "V0.9.4 · 規則查核版",
+  "checkedAt": "2026-12-03",
   "rulesVersion": "Autumn 2026 · Core v1.4",
   "coverageLabel": "收錄 69 支 · 非全欄位驗證完成",
   "sources": [
@@ -62,8 +62,8 @@
   ],
   "limitations": [
     "已交叉核對69個戰幫名稱及四大聯盟分類；不宣稱所有詳細欄位已完整驗證。",
-    "已確認2026-11-20官方下載清單、Autumn 2026 FAQ及競賽格式／禁限表；部分個別卷軸與戰士卡尚待逐張核驗。",
-    "部分紙本卷軸、成員、背景及詳細戰術待逐項核對，請查看每個戰幫的待查清單。",
+    "已核對8支官方數位戰幫的完整卷軸摘要與Autumn 2026 FAQ；其餘61支完整卷軸仍待核對。所有69支戰士卡數值及外部圖庫版本尚未完成逐張對照。",
+    "勢力45支、背景44支、成員名單27支仍待補；四類AI戰術分析各36支待補。欄位是否有文字不代表全戰幫已驗證。",
     "中文名稱為非官方譯名；57支已提供本站模型縮圖（部分為代表模型／戰場實景），12支暫以戰士卡預覽補位，整隊照片待補。照片外部載入，著作權屬Games Workshop；來源連結不代表官方背書或再授權。",
     "部分戰士人數暫採 UnderworldsDB 次級來源，詳情逐筆標示；未宣稱69支全部完成官方逐卡核驗。",
     "圖示與第二版卡圖由 UnderworldsDB 外部載入；能顯示卡片不代表規則已完成核驗。第一版僅提供明確標示的歷史來源入口。"
@@ -95,5 +95,7 @@
     "version": "Autumn 2026",
     "url": "https://assets.warhammer-community.com/eng_20-11_whuw_core%26key_organised_play_formats-kllgytahde-vrr2wgc0sj.pdf"
   },
-  "imageCheckedAt": "2026-12-03"
+  "imageCheckedAt": "2026-12-03",
+  "rulesSummaryReviewedCount": 8,
+  "verificationAudit": "data/verification-audit.json"
 }

@@ -55,3 +55,18 @@ for w in rows:
   assert u.startswith('https://www.underworldsdb.com/') and '/1.0/' not in u
  assert not v['legacySource'] or v['legacySource']=='https://www.underworldsdb.com/1.0/warbands.php'
 print('PASS: 69 visual records, second-edition-only card URLs, separate legacy links')
+
+# Verification status is supported by field-level evidence, not image availability.
+reviewed=[w for w in rows if w.get('fieldVerification',{}).get('warscroll',{}).get('status')=='summary-reviewed']
+assert len(reviewed)==source['rulesSummaryReviewedCount']==8
+for w in rows:
+ assert len(w['pendingKeys'])==len(set(w['pendingKeys']))==len(w['pending'])
+ assert 'cards' in w['pendingKeys']
+ if w in reviewed:
+  assert 'rules' not in w['pendingKeys'] and len(w['abilities'])>=5
+  v=w['fieldVerification']['warscroll']
+  assert v['url'].startswith('https://assets.warhammer-community.com/') and v['faqPages'] and v['pages']==[1]
+  assert all(w[f] for f in ['faction','lore','strengths','weaknesses','deckAdvice','beginner'])
+for id in ['the-sepulchral-guard','daggok-s-stab-ladz','eyes-of-the-nine']:
+ assert 'count' not in next(w for w in rows if w['id']==id)['pendingKeys']
+print('PASS: unique pending categories; eight evidence-backed scroll summaries; card audit remains explicit')

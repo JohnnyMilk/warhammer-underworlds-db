@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-03",
+  "baselineVersion": "V0.9.3",
+  "rawPendingBefore": 579,
+  "normalizedPendingBefore": 423,
+  "duplicateCategoryLabelsRemoved": 156,
+  "rulesSummariesReviewed": [
+    "the-farstriders",
+    "ironsoul-s-condemnors",
+    "brethren-of-the-bolt",
+    "cyreni-s-razors",
+    "spiteclaw-s-swarm",
+    "the-sepulchral-guard",
+    "zondara-s-gravebreakers",
+    "daggok-s-stab-ladz"
+  ],
+  "officialNarrativeUpdates": [
+    "domitan-s-stormcoven",
+    "gryselle-s-arenai",
+    "skabbik-s-plaguepack",
+    "hedkrakka-s-madmob"
+  ],
+  "memberCountUpdates": [
+    "eyes-of-the-nine"
+  ],
+  "newExplicitScope": "全69支新增戰士卡數值與外部圖庫版本逐張對照，避免把HTTP載入成功視為內容核驗。",
+  "pendingAfter": 437,
+  "categoriesAfter": {
+    "rules": 61,
+    "cards": 69,
+    "faction": 45,
+    "lore": 44,
+    "photo": 12,
+    "strengths": 36,
+    "weaknesses": 36,
+    "deckAdvice": 36,
+    "beginner": 36,
+    "members": 27,
+    "count": 26,
+    "rights": 9
+  }
+}
