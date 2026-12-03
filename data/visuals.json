@@ -1,0 +1,2133 @@
+{
+  "checkedAt": "2026-12-03",
+  "source": "https://www.underworldsdb.com/warbands.php",
+  "sourceUpdateLabel": "來源頁的勘誤標示為 February 2026；圖卡是否納入後續修訂尚待逐張核對。",
+  "assets": {
+    "domitan-s-stormcoven": {
+      "slug": "domitans-stormcoven",
+      "icon": "https://www.underworldsdb.com/img/domitans-stormcoven-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Order-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Order-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/domitans-stormcoven-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/domitans-stormcoven-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/domitans-stormcoven-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/domitans-stormcoven-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/domitans-stormcoven-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/domitans-stormcoven-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "gryselle-s-arenai": {
+      "slug": "gryselles-arenai",
+      "icon": "https://www.underworldsdb.com/img/gryselles-arenai-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Order-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Order-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gryselles-arenai-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-storm-of-celestus": {
+      "slug": "storm-of-celestus",
+      "icon": "https://www.underworldsdb.com/img/storm-of-celestus-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Order-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Order-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/storm-of-celestus-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/storm-of-celestus-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/storm-of-celestus-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/storm-of-celestus-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/storm-of-celestus-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/storm-of-celestus-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/storm-of-celestus-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/storm-of-celestus-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "skaeth-s-wild-hunt": {
+      "slug": "skaeths-wild-hunt",
+      "icon": "https://www.underworldsdb.com/img/skaeths-wild-hunt-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Order-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Order-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skaeths-wild-hunt-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "morgwaeth-s-blade-coven": {
+      "slug": "morgwaeths-blade-coven",
+      "icon": "https://www.underworldsdb.com/img/morgwaeths-blade-coven-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Order-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Order-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/morgwaeths-blade-coven-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "stormsire-s-cursebreakers": {
+      "slug": "stormsires-cursebreakers",
+      "icon": "https://www.underworldsdb.com/img/stormsires-cursebreakers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Order-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Order-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/stormsires-cursebreakers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/stormsires-cursebreakers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/stormsires-cursebreakers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/stormsires-cursebreakers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/stormsires-cursebreakers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/stormsires-cursebreakers-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "steelheart-s-champions": {
+      "slug": "steelhearts-champions",
+      "icon": "https://www.underworldsdb.com/img/steelhearts-champions-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Order-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Order-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/steelhearts-champions-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/steelhearts-champions-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/steelhearts-champions-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/steelhearts-champions-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/steelhearts-champions-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/steelhearts-champions-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-chosen-axes": {
+      "slug": "the-chosen-axes",
+      "icon": "https://www.underworldsdb.com/img/the-chosen-axes-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Order-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Order-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-chosen-axes-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-chosen-axes-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-chosen-axes-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-chosen-axes-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-chosen-axes-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-chosen-axes-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-chosen-axes-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-chosen-axes-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "skabbik-s-plaguepack": {
+      "slug": "skabbiks-plaguepack",
+      "icon": "https://www.underworldsdb.com/img/skabbiks-plaguepack-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Chaos-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Chaos-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skabbiks-plaguepack-6-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "grashrak-s-despoilers": {
+      "slug": "grashraks-despoilers",
+      "icon": "https://www.underworldsdb.com/img/grashraks-despoilers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Chaos-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Chaos-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grashraks-despoilers-6-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "eyes-of-the-nine": {
+      "slug": "eyes-of-the-nine",
+      "icon": "https://www.underworldsdb.com/img/eyes-of-the-nine-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Chaos-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Chaos-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/eyes-of-the-nine-6-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "godsworn-hunt": {
+      "slug": "godsworn-hunt",
+      "icon": "https://www.underworldsdb.com/img/godsworn-hunt-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Chaos-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Chaos-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/godsworn-hunt-6-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "garrek-s-reavers": {
+      "slug": "garreks-reavers",
+      "icon": "https://www.underworldsdb.com/img/garreks-reavers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Chaos-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Chaos-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/garreks-reavers-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "magore-s-fiends": {
+      "slug": "magores-fiends",
+      "icon": "https://www.underworldsdb.com/img/magores-fiends-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Chaos-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Chaos-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/magores-fiends-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/magores-fiends-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/magores-fiends-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/magores-fiends-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/magores-fiends-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/magores-fiends-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/magores-fiends-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/magores-fiends-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "drepur-s-wraithcreepers": {
+      "slug": "drepurs-wraithcreepers",
+      "icon": "https://www.underworldsdb.com/img/drepurs-wraithcreepers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Death-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Death-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/drepurs-wraithcreepers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/drepurs-wraithcreepers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/drepurs-wraithcreepers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/drepurs-wraithcreepers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/drepurs-wraithcreepers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/drepurs-wraithcreepers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/drepurs-wraithcreepers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/drepurs-wraithcreepers-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "lady-harrow-s-mournflight": {
+      "slug": "lady-harrows-mournflight",
+      "icon": "https://www.underworldsdb.com/img/lady-harrows-mournflight-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Death-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Death-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/lady-harrows-mournflight-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/lady-harrows-mournflight-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/lady-harrows-mournflight-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/lady-harrows-mournflight-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/lady-harrows-mournflight-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/lady-harrows-mournflight-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/lady-harrows-mournflight-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/lady-harrows-mournflight-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "hedkrakka-s-madmob": {
+      "slug": "hedkrakkas-madmob",
+      "icon": "https://www.underworldsdb.com/img/hedkrakkas-madmob-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Destruction-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Destruction-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hedkrakkas-madmob-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hedkrakkas-madmob-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hedkrakkas-madmob-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hedkrakkas-madmob-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hedkrakkas-madmob-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hedkrakkas-madmob-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hedkrakkas-madmob-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hedkrakkas-madmob-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "ironskull-s-boyz": {
+      "slug": "ironskulls-boyz",
+      "icon": "https://www.underworldsdb.com/img/ironskulls-boyz-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/Destruction-01.png?v=1.14",
+        "https://www.underworldsdb.com/cards/fighters/Destruction-02.png?v=1.14"
+      ],
+      "scrollKind": "grand-alliance",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ironskulls-boyz-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ironskulls-boyz-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ironskulls-boyz-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ironskulls-boyz-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ironskulls-boyz-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ironskulls-boyz-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ironskulls-boyz-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ironskulls-boyz-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "hexbane-s-hunters": {
+      "slug": "hexbanes-hunters",
+      "icon": "https://www.underworldsdb.com/img/hexbanes-hunters-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hexbanes-hunters-6-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "myari-s-purifiers": {
+      "slug": "myaris-purifiers",
+      "icon": "https://www.underworldsdb.com/img/myaris-purifiers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/myaris-purifiers-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "thundrik-s-profiteers": {
+      "slug": "thundriks-profiteers",
+      "icon": "https://www.underworldsdb.com/img/thundriks-profiteers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thundriks-profiteers-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "ylthari-s-guardians": {
+      "slug": "yltharis-guardians",
+      "icon": "https://www.underworldsdb.com/img/yltharis-guardians-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/yltharis-guardians-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "khagra-s-ravagers": {
+      "slug": "khagras-ravagers",
+      "icon": "https://www.underworldsdb.com/img/khagras-ravagers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/khagras-ravagers-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "ephilim-s-pandaemonium": {
+      "slug": "ephilims-pandaemonium",
+      "icon": "https://www.underworldsdb.com/img/ephilims-pandaemonium-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ephilims-pandaemonium-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-dread-pageant": {
+      "slug": "the-dread-pageant",
+      "icon": "https://www.underworldsdb.com/img/the-dread-pageant-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-dread-pageant-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "gorechosen-of-dromm": {
+      "slug": "gorechosen-of-dromm",
+      "icon": "https://www.underworldsdb.com/img/gorechosen-of-dromm-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/gorechosen-of-dromm-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gorechosen-of-dromm-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gorechosen-of-dromm-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gorechosen-of-dromm-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gorechosen-of-dromm-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gorechosen-of-dromm-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gorechosen-of-dromm-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-headsmen-s-curse": {
+      "slug": "the-headsmens-curse",
+      "icon": "https://www.underworldsdb.com/img/the-headsmens-curse-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-headsmens-curse-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-crimson-court": {
+      "slug": "the-crimson-court",
+      "icon": "https://www.underworldsdb.com/img/the-crimson-court-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-crimson-court-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-crimson-court-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-crimson-court-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-crimson-court-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-crimson-court-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-crimson-court-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-crimson-court-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-crimson-court-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-crimson-court-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "kainan-s-reapers": {
+      "slug": "kainans-reapers",
+      "icon": "https://www.underworldsdb.com/img/kainans-reapers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/kainans-reapers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kainans-reapers-6-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-grymwatch": {
+      "slug": "the-grymwatch",
+      "icon": "https://www.underworldsdb.com/img/the-grymwatch-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-grymwatch-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-6-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-7.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-grymwatch-7-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "grinkrak-s-looncourt": {
+      "slug": "grinkraks-looncourt",
+      "icon": "https://www.underworldsdb.com/img/grinkraks-looncourt-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-6-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-7.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grinkraks-looncourt-7-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "blackpowder-s-buccaneers": {
+      "slug": "blackpowders-buccaneers",
+      "icon": "https://www.underworldsdb.com/img/blackpowders-buccaneers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blackpowders-buccaneers-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "da-kunnin-krew": {
+      "slug": "da-kunnin-krew",
+      "icon": "https://www.underworldsdb.com/img/da-kunnin-krew-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/da-kunnin-krew-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "morgok-s-krushas": {
+      "slug": "morgoks-krushas",
+      "icon": "https://www.underworldsdb.com/img/morgoks-krushas-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/morgoks-krushas-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/morgoks-krushas-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/morgoks-krushas-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/morgoks-krushas-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/morgoks-krushas-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/morgoks-krushas-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/morgoks-krushas-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "xandire-s-truthseekers": {
+      "slug": "xandires-truthseekers",
+      "icon": "https://www.underworldsdb.com/img/xandires-truthseekers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/xandires-truthseekers-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-shadeborn": {
+      "slug": "the-shadeborn",
+      "icon": "https://www.underworldsdb.com/img/the-shadeborn-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-shadeborn-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-shadeborn-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-shadeborn-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-shadeborn-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-shadeborn-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-shadeborn-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-shadeborn-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-shadeborn-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-shadeborn-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-starblood-stalkers": {
+      "slug": "the-starblood-stalkers",
+      "icon": "https://www.underworldsdb.com/img/the-starblood-stalkers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-starblood-stalkers-6-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "elathain-s-soulraid": {
+      "slug": "elathains-soulraid",
+      "icon": "https://www.underworldsdb.com/img/elathains-soulraid-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/elathains-soulraid-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "gnarlspirit-pack": {
+      "slug": "gnarlspirit-pack",
+      "icon": "https://www.underworldsdb.com/img/gnarlspirit-pack-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/gnarlspirit-pack-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "skittershank-s-clawpack": {
+      "slug": "skittershanks-clawpack",
+      "icon": "https://www.underworldsdb.com/img/skittershanks-clawpack-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/skittershanks-clawpack-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-thricefold-discord": {
+      "slug": "the-thricefold-discord",
+      "icon": "https://www.underworldsdb.com/img/the-thricefold-discord-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-thricefold-discord-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-thricefold-discord-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-thricefold-discord-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-thricefold-discord-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-thricefold-discord-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-thricefold-discord-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-thricefold-discord-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-wurmspat": {
+      "slug": "the-wurmspat",
+      "icon": "https://www.underworldsdb.com/img/the-wurmspat-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-wurmspat-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-wurmspat-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-wurmspat-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-wurmspat-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-wurmspat-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-wurmspat-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-wurmspat-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-exiled-dead": {
+      "slug": "the-exiled-dead",
+      "icon": "https://www.underworldsdb.com/img/the-exiled-dead-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-6-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-7.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-exiled-dead-7-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-sons-of-velmorn": {
+      "slug": "sons-of-velmorn",
+      "icon": "https://www.underworldsdb.com/img/sons-of-velmorn-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sons-of-velmorn-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-skinnerkin": {
+      "slug": "the-skinnerkin",
+      "icon": "https://www.underworldsdb.com/img/the-skinnerkin-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-skinnerkin-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "thorns-of-the-briar-queen": {
+      "slug": "thorns-of-the-briar-queen",
+      "icon": "https://www.underworldsdb.com/img/thorns-of-the-briar-queen-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-6-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-7.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thorns-of-the-briar-queen-7-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "hrothgorn-s-mantrappers": {
+      "slug": "hrothgorns-mantrappers",
+      "icon": "https://www.underworldsdb.com/img/hrothgorns-mantrappers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/hrothgorns-mantrappers-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "rippa-s-snarlfangs": {
+      "slug": "rippas-snarlfangs",
+      "icon": "https://www.underworldsdb.com/img/rippas-snarlfangs-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/rippas-snarlfangs-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/rippas-snarlfangs-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/rippas-snarlfangs-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/rippas-snarlfangs-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/rippas-snarlfangs-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/rippas-snarlfangs-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/rippas-snarlfangs-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "mollog-s-mob": {
+      "slug": "mollogs-mob",
+      "icon": "https://www.underworldsdb.com/img/mollogs-mob-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/mollogs-mob-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/mollogs-mob-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/mollogs-mob-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/mollogs-mob-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/mollogs-mob-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/mollogs-mob-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/mollogs-mob-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/mollogs-mob-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/mollogs-mob-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "zarbag-s-gitz": {
+      "slug": "zarbags-gitz",
+      "icon": "https://www.underworldsdb.com/img/zarbags-gitz-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-6-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-7.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-7-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-8.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-8-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-9.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zarbags-gitz-9-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-farstriders": {
+      "slug": "the-farstriders",
+      "icon": "https://www.underworldsdb.com/img/the-farstriders-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-farstriders-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-farstriders-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-farstriders-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-farstriders-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-farstriders-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-farstriders-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-farstriders-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "ironsoul-s-condemnors": {
+      "slug": "ironsouls-condemners",
+      "icon": "https://www.underworldsdb.com/img/ironsouls-condemners-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/ironsouls-condemners-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ironsouls-condemners-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ironsouls-condemners-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ironsouls-condemners-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ironsouls-condemners-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/ironsouls-condemners-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/ironsouls-condemners-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "brethren-of-the-bolt": {
+      "slug": "brethren-of-the-bolt",
+      "icon": "https://www.underworldsdb.com/img/brethren-of-the-bolt-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/brethren-of-the-bolt-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "cyreni-s-razors": {
+      "slug": "cyrenis-razors",
+      "icon": "https://www.underworldsdb.com/img/cyrenis-razors-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/cyrenis-razors-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "spiteclaw-s-swarm": {
+      "slug": "spiteclaws-swarm",
+      "icon": "https://www.underworldsdb.com/img/spiteclaws-swarm-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/spiteclaws-swarm-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-sepulchral-guard": {
+      "slug": "sepulchral-guard",
+      "icon": "https://www.underworldsdb.com/img/sepulchral-guard-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-5-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-6.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-6-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-7.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/sepulchral-guard-7-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "zondara-s-gravebreakers": {
+      "slug": "zondaras-gravebreakers",
+      "icon": "https://www.underworldsdb.com/img/zondaras-gravebreakers-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zondaras-gravebreakers-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "daggok-s-stab-ladz": {
+      "slug": "daggoks-stab-ladz",
+      "icon": "https://www.underworldsdb.com/img/daggoks-stab-ladz-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": "https://www.underworldsdb.com/1.0/warbands.php",
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/daggoks-stab-ladz-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-emberwatch": {
+      "slug": "the-emberwatch",
+      "icon": "https://www.underworldsdb.com/img/the-emberwatch-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/the-emberwatch-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-emberwatch-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-emberwatch-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-emberwatch-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-emberwatch-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/the-emberwatch-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/the-emberwatch-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "the-jaws-of-itzl": {
+      "slug": "jaws-of-itzl",
+      "icon": "https://www.underworldsdb.com/img/jaws-of-itzl-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/jaws-of-itzl-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "knives-of-the-crone": {
+      "slug": "knives-of-the-crone",
+      "icon": "https://www.underworldsdb.com/img/knives-of-the-crone-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/knives-of-the-crone-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "kurnoth-s-heralds": {
+      "slug": "kurnoths-heralds",
+      "icon": "https://www.underworldsdb.com/img/kurnoths-heralds-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/kurnoths-heralds-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kurnoths-heralds-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kurnoths-heralds-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kurnoths-heralds-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kurnoths-heralds-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kurnoths-heralds-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kurnoths-heralds-3-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "thyrielle-s-zephyrites": {
+      "slug": "thyrielles-zephyrites",
+      "icon": "https://www.underworldsdb.com/img/thyrielles-zephyrites-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thyrielles-zephyrites-4-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "zikkit-s-tunnelpack": {
+      "slug": "zikkits-tunnelpack",
+      "icon": "https://www.underworldsdb.com/img/zikkits-tunnelpack-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/zikkits-tunnelpack-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "grandfather-s-gardeners": {
+      "slug": "grandfathers-gardeners",
+      "icon": "https://www.underworldsdb.com/img/grandfathers-gardeners-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/grandfathers-gardeners-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "kamandora-s-blades": {
+      "slug": "kamandoras-blades",
+      "icon": "https://www.underworldsdb.com/img/kamandoras-blades-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/kamandoras-blades-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "blood-of-the-bull": {
+      "slug": "blood-of-the-bull",
+      "icon": "https://www.underworldsdb.com/img/blood-of-the-bull-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/blood-of-the-bull-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "thanatek-s-tithe": {
+      "slug": "thanateks-tithe",
+      "icon": "https://www.underworldsdb.com/img/thanateks-tithe-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/thanateks-tithe-5-inspired.png?v=1.14"
+        }
+      ]
+    },
+    "borgit-s-beastgrabbaz": {
+      "slug": "borgits-beastgrabbaz",
+      "icon": "https://www.underworldsdb.com/img/borgits-beastgrabbaz-icon.png",
+      "source": "https://www.underworldsdb.com/warbands.php",
+      "legacySource": null,
+      "warscrolls": [
+        "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-0.png?v=1.14"
+      ],
+      "scrollKind": "warband",
+      "fighters": [
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-1.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-1-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-2.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-2-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-3.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-3-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-4.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-4-inspired.png?v=1.14"
+        },
+        {
+          "normal": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-5.png?v=1.14",
+          "inspired": "https://www.underworldsdb.com/cards/fighters/borgits-beastgrabbaz-5-inspired.png?v=1.14"
+        }
+      ]
+    }
+  }
+}

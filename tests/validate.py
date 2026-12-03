@@ -44,3 +44,14 @@ for w in image_rows:
  assert w['image']['kind'] in ['warband','representative','battle-scene']
  assert w['image']['credit']
 print('PASS: image source allowlist, source-page consistency and honest image coverage')
+
+visuals=json.loads((root/'data/visuals.json').read_text())['assets']
+assert set(visuals)=={w['id'] for w in rows}
+for w in rows:
+ v=visuals[w['id']]
+ assert v['fighters'] and v['warscrolls']
+ assert len(v['warscrolls'])==(2 if v['scrollKind']=='grand-alliance' else 1)
+ for u in [v['icon'],*v['warscrolls'],*[u for f in v['fighters'] for u in f.values()]]:
+  assert u.startswith('https://www.underworldsdb.com/') and '/1.0/' not in u
+ assert not v['legacySource'] or v['legacySource']=='https://www.underworldsdb.com/1.0/warbands.php'
+print('PASS: 69 visual records, second-edition-only card URLs, separate legacy links')

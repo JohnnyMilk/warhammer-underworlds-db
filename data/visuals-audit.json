@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-03",
+  "source": "https://www.underworldsdb.com/warbands.php",
+  "warbandIcons": 69,
+  "uniqueImageURLs": 768,
+  "http200ImageContentTypes": 768,
+  "method": "HTTP HEAD status and Content-Type; representative browser rendering checks, not every card visually verified",
+  "fighterCardFaces": 640,
+  "limitations": [
+    "Card images are secondary references; not individually reconciled with Autumn 2026 FAQ.",
+    "HTTP availability does not verify image identity or rules completeness.",
+    "12 warbands use a first-fighter card preview; full-team model photos still pending."
+  ]
+}
