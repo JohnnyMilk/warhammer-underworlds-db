@@ -33,3 +33,14 @@ source=json.loads((root/'data/sources.json').read_text())
 assert len(source['competition']['forsaken'])==4
 assert len(source['competition']['restricted'])==12
 print('PASS: current format sources, verified member counts, external image-page links, 4/12 Nemesis lists')
+
+images=json.loads((root/'data/images-audit.json').read_text())
+image_rows=[w for w in rows if w.get('image')]
+assert len(image_rows)==images['previewCount']
+assert {w['id'] for w in rows if not w.get('image')}=={w['id'] for w in images['missing']}
+for w in image_rows:
+ assert w['image']['url'].startswith('https://assets.warhammer-community.com/')
+ assert w['image']['sourcePage']==w['imagePage']['url']
+ assert w['image']['kind'] in ['warband','representative','battle-scene']
+ assert w['image']['credit']
+print('PASS: image source allowlist, source-page consistency and honest image coverage')
